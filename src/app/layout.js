@@ -6,7 +6,10 @@ export const metadata = {
   metadataBase: new URL(siteUrl),
   title: siteName,
   verification: {
-    google: "yGtkk6mSU4cI4BBQbCqWSOVf57uaKxFL8AZjvcOI430",
+    google: [
+      "yGtkk6mSU4cI4BBQbCqWSOVf57uaKxFL8AZjvcOI430",
+      "5A_AtDU5n3sN37xGJwm2AtccmdRr5H8rIlMWS_ez9R0",
+    ],
   },
 };
 
