@@ -177,7 +177,7 @@ export default function ServicesCategories() {
           
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold leading-[0.95] mb-6">
+              <h2 className="text-6xl md:text-7xl lg:text-8xl font-bold leading-[0.95] mb-6">
                 <span className="bg-gradient-to-r from-gray-900 via-gray-800 to-[#2d4c7b] bg-clip-text text-transparent">
                   Subsidiary
                 </span>
@@ -187,7 +187,7 @@ export default function ServicesCategories() {
                 </span>
                 <br />
                 <span className="text-gray-900">Excellence</span>
-              </h1>
+              </h2>
               <div className="w-24 h-1.5 bg-gradient-to-r from-[#2d4c7b] to-blue-400 rounded-full"></div>
             </div>
             

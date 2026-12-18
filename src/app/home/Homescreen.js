@@ -13,8 +13,8 @@ const HomeSlideshow = () => {
       id: 0,
       type: 'video',
       title: "Welcome to MBR Group",
-      subtitle: "Leading Innovation Across Industries",
-      description: "Transforming businesses through technology, agriculture, and sustainable solutions",
+      subtitle: "A business group founded in Sri Lanka",
+      description: "Explore our businesses in technology, agriculture, food, transport, energy, travel and finance.",
       videoUrl: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
       bgColor: "from-blue-600 to-purple-600"
     },
@@ -162,94 +162,82 @@ const HomeSlideshow = () => {
     setCurrentSlide((prev) => (prev + 1) % slides.length);
   };
 
-  // Smooth scroll function
-  const handleSmoothScroll = (e, targetId) => {
-    e.preventDefault();
-    const element = document.querySelector(targetId);
-    if (element) {
-      const navHeight = 80; // Height of sticky navigation
-      const elementPosition = element.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - navHeight;
-
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: 'smooth'
-      });
-    }
-  };
-
   return (
     <div className="relative w-full h-[600px] overflow-hidden bg-gray-900">
       {/* Slides */}
-      {slides.map((slide, index) => (
-        <div
-          key={slide.id}
-          className={`absolute inset-0 transition-opacity duration-1000 ${
-            index === currentSlide ? 'opacity-100' : 'opacity-0'
-          }`}
-        >
-          {/* Video Slide */}
-          {slide.type === 'video' && (
-            <div className="absolute inset-0">
-              <video
-                ref={videoRef}
-                className="w-full h-full object-cover"
-                autoPlay
-                muted
-                playsInline
+      {slides.map((slide, index) => {
+        const Heading = index === 0 ? 'h1' : 'h2';
+        return (
+          <div
+            key={slide.id}
+            inert={index !== currentSlide}
+            className={`absolute inset-0 transition-opacity duration-1000 ${
+              index === currentSlide ? 'opacity-100' : 'opacity-0'
+            }`}
+          >
+            {/* Video Slide */}
+            {slide.type === 'video' && (
+              <div className="absolute inset-0">
+                <video
+                  ref={videoRef}
+                  className="w-full h-full object-cover"
+                  autoPlay
+                  muted
+                  playsInline
+                >
+                  <source src={slide.videoUrl} type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+                {/* Video Overlay */}
+                <div className={`absolute inset-0 bg-gradient-to-r ${slide.bgColor} opacity-40`}></div>
+              </div>
+            )}
+
+            {/* Image Slide */}
+            {slide.type === 'image' && (
+              <div
+                className="absolute inset-0 bg-cover bg-center"
+                style={{ backgroundImage: `url(${slide.image})` }}
               >
-                <source src={slide.videoUrl} type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-              {/* Video Overlay */}
-              <div className={`absolute inset-0 bg-gradient-to-r ${slide.bgColor} opacity-40`}></div>
-            </div>
-          )}
+                {/* Overlay */}
+                <div className={`absolute inset-0 bg-gradient-to-r ${slide.bgColor} opacity-75`}></div>
+              </div>
+            )}
 
-          {/* Image Slide */}
-          {slide.type === 'image' && (
-            <div
-              className="absolute inset-0 bg-cover bg-center"
-              style={{ backgroundImage: `url(${slide.image})` }}
-            >
-              {/* Overlay */}
-              <div className={`absolute inset-0 bg-gradient-to-r ${slide.bgColor} opacity-75`}></div>
-            </div>
-          )}
-
-          {/* Content */}
-          <div className="relative z-10 h-full flex items-center">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-              <div className="max-w-3xl">
-                <h1 className="text-5xl md:text-6xl font-bold text-white mb-4 animate-fade-in">
-                  {slide.title}
-                </h1>
-                <h2 className="text-2xl md:text-3xl text-white/90 mb-6 animate-fade-in-delay-1">
-                  {slide.subtitle}
-                </h2>
-                <p className="text-lg md:text-xl text-white/80 mb-8 animate-fade-in-delay-2">
-                  {slide.description}
-                </p>
-                <div className="flex gap-4 animate-fade-in-delay-3">
-                  <button 
-                    onClick={(e) => handleSmoothScroll(e, '#tokilo')}
-                    className="px-8 py-3 bg-white text-gray-900 rounded-lg font-semibold hover:bg-gray-100 transition-colors shadow-lg flex items-center gap-2"
-                  >
-                    Learn More
-                    <ArrowRight className="w-5 h-5" />
-                  </button>
-                  <button 
-                    onClick={(e) => handleSmoothScroll(e, '#contact')}
-                    className="px-8 py-3 bg-transparent border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors"
-                  >
-                    Contact Us
-                  </button>
+            {/* Content */}
+            <div className="relative z-10 h-full flex items-center">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div className="max-w-3xl">
+                  <Heading className="text-5xl md:text-6xl font-bold text-white mb-4 animate-fade-in">
+                    {slide.title}
+                  </Heading>
+                  <p className="text-2xl md:text-3xl text-white/90 mb-6 animate-fade-in-delay-1">
+                    {slide.subtitle}
+                  </p>
+                  <p className="text-lg md:text-xl text-white/80 mb-8 animate-fade-in-delay-2">
+                    {slide.description}
+                  </p>
+                  <div className="flex gap-4 animate-fade-in-delay-3">
+                    <a
+                      href="/portfolio"
+                      className="px-8 py-3 bg-white text-gray-900 rounded-lg font-semibold hover:bg-gray-100 transition-colors shadow-lg flex items-center gap-2"
+                    >
+                      Explore our businesses
+                      <ArrowRight className="w-5 h-5" />
+                    </a>
+                    <a
+                      href="#contact"
+                      className="px-8 py-3 bg-transparent border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors"
+                    >
+                      Contact Us
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-      ))}
+        );
+      })}
 
       {/* Navigation Arrows - Hidden on mobile, visible on desktop */}
       <button

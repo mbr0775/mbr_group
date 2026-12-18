@@ -1,9 +1,10 @@
 import "./globals.css";
 import { miSansLatin } from '../../font/local'
+import { siteName, siteUrl } from "../lib/site";
 
 export const metadata = {
-  title: "MBR Group",
-  description: "The official website of MBR Group - Innovating for a smarter future.",
+  metadataBase: new URL(siteUrl),
+  title: siteName,
 };
 
 export default function RootLayout({ children }) {

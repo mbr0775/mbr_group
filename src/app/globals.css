@@ -22,3 +22,16 @@ body {
   color: var(--foreground);
   font-family: var(--font-mi-sans-latin), sans-serif;
 }
+
+main [id] {
+  scroll-margin-top: 5rem;
+}
+
+@media (scripting: none) {
+  #businesses section,
+  main .opacity-0:not([inert]):is(.translate-y-10, .translate-y-20, .translate-x-20, .-translate-x-20) {
+    opacity: 1 !important;
+    transform: none !important;
+    translate: none !important;
+  }
+}

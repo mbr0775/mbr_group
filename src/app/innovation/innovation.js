@@ -149,9 +149,9 @@ const InnovationPage = () => {
               <Rocket className="w-4 h-4" />
               Innovation Hub
             </div>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-white via-blue-100 to-white">
+            <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-white via-blue-100 to-white">
               Innovation at MBR Group
-            </h1>
+            </h2>
             <p className="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed">
               Pioneering the future with technology and sustainable solutions
             </p>

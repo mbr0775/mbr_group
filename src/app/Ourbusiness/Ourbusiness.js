@@ -39,10 +39,9 @@ const OurBusiness = () => {
     <div className="bg-gray-50">
       {/* Main Business Overview Section */}
       <div className="container mx-auto px-4 py-20">
-        <h1 className="text-5xl font-bold text-center mb-6 text-[#264169]">Our Businesses</h1>
+        <h2 className="text-5xl font-bold text-center mb-6 text-[#264169]">Our Businesses</h2>
         <p className="text-center text-gray-600 text-lg max-w-3xl mx-auto mb-16">
-          Explore our diverse portfolio of innovative businesses spanning across multiple industries, 
-          each committed to excellence and delivering exceptional value.
+          Browse the <a href="/portfolio" className="font-semibold text-[#264169] underline underline-offset-4">MBR Group business directory</a> to find each subsidiary by industry.
         </p>
       </div>
 
@@ -71,7 +70,7 @@ const OurBusiness = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80" 
                   alt="Digital Transformation"
                   className="w-full h-[400px] object-cover"
@@ -88,7 +87,7 @@ const OurBusiness = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
             <div>
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80" 
                   alt="E-commerce Platform"
                   className="w-full h-[400px] object-cover"
@@ -124,7 +123,7 @@ const OurBusiness = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
             <div>
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80" 
                   alt="Travel and Tourism"
                   className="w-full h-[400px] object-cover"
@@ -179,7 +178,7 @@ const OurBusiness = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=80" 
                   alt="Sustainable Farming"
                   className="w-full h-[400px] object-cover"
@@ -196,7 +195,7 @@ const OurBusiness = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
             <div>
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800&q=80" 
                   alt="Livestock Management"
                   className="w-full h-[400px] object-cover"
@@ -218,12 +217,14 @@ const OurBusiness = () => {
                 comprehensive services for livestock farming, including health management, breeding programs, 
                 and supply chain optimization, always delivering excellence.
               </p>
-              <button 
-                onClick={() => window.open('https://agroherds-website.vercel.app/', '_blank')}
+              <a
+                href="https://agroherds-website.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl"
               >
-                Discover More
-              </button>
+                Visit Agroherds
+              </a>
             </div>
           </div>
         </div>
@@ -254,7 +255,7 @@ const OurBusiness = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=800&q=80" 
                   alt="Fresh Seafood"
                   className="w-full h-[400px] object-cover"
@@ -271,7 +272,7 @@ const OurBusiness = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
             <div>
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" 
                   alt="Healthy Food"
                   className="w-full h-[400px] object-cover"
@@ -326,7 +327,7 @@ const OurBusiness = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80" 
                   alt="Automotive Services"
                   className="w-full h-[400px] object-cover"
@@ -343,7 +344,7 @@ const OurBusiness = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
             <div>
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=800&q=80" 
                   alt="Logistics and Shipping"
                   className="w-full h-[400px] object-cover"
@@ -398,7 +399,7 @@ const OurBusiness = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80" 
                   alt="Renewable Energy"
                   className="w-full h-[400px] object-cover"
@@ -415,7 +416,7 @@ const OurBusiness = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
             <div>
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80" 
                   alt="Travel and Tourism"
                   className="w-full h-[400px] object-cover"
@@ -451,7 +452,7 @@ const OurBusiness = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
             <div>
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80" 
                   alt="Travel and Tourism"
                   className="w-full h-[400px] object-cover"
@@ -506,7 +507,7 @@ const OurBusiness = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
-                <img 
+                <img loading="lazy"
                   src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80" 
                   alt="Financial Services"
                   className="w-full h-[400px] object-cover"

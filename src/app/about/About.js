@@ -71,9 +71,9 @@ const AboutPage = () => {
               About MBR Group
             </div>
             
-            <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 animate-fade-in-delay-1">
+            <h2 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 animate-fade-in-delay-1">
               Building the <span className="text-[#2d4c7b]">Future</span>
-            </h1>
+            </h2>
             
             <div className="space-y-4 text-lg text-gray-700 leading-relaxed animate-fade-in-delay-2">
               <p>

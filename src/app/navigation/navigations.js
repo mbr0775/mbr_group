@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Image from 'next/image';
 import { ChevronDown, Menu, X, User, Search } from 'lucide-react';
 import { Inter } from 'next/font/google';
+import { businessGroups } from '../../lib/businesses';
 import mbrlogo from '../../../public/mbrlogo.png';
 
 const inter = Inter({ 
@@ -34,58 +35,7 @@ const Navigation = () => {
       label: 'Our Businesses',
       href: '#businesses',
       hasDropdown: true,
-      dropdownItems: [
-        {
-          category: 'Technology & Digital',
-          items: [
-            { name: 'Tokilo Technologies', href: '#tokilo' },
-            { name: 'Athimart', href: '#athimart' },
-            { name: 'Fixthan', href: '#fixthan' },
-          ],
-        },
-        {
-          category: 'Agriculture & Livestock',
-          items: [
-            { name: 'Agrozin', href: '#agrozin' },
-            { name: 'Agroherds', href: '#agroherds' },
-          ],
-        },
-        {
-          category: 'Seafood & Food',
-          items: [
-            { name: 'Tidrox', href: '#tidrox' },
-            { name: 'Eatzwee', href: '#eatzwee' },
-          ],
-        },
-        {
-          category: 'Vehicle & Transport',
-          items: [
-            { name: 'Pistano', href: '#pistano' },
-            { name: 'Shipzem', href: '#shipzem' },
-
-          ],
-        },
-
-        {
-          category: 'Energy & Power',
-          items: [
-            { name: 'Neonzer', href: '#neonzer' },
-          ],
-        },
-        {
-          category: 'Tourism & Travel',
-          items: [
-            { name: 'Tripzem', href: '#tripzem' },
-            { name: 'Genexza', href: '#genexza' },
-          ],
-        },
-        {
-          category: 'Investment & Finance',
-          items: [
-            { name: 'Finexza', href: '#finexza' },
-          ],
-        },
-      ],
+      dropdownItems: businessGroups,
     },
     {
       id: 'innovation',
