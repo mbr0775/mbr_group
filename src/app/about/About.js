@@ -94,12 +94,12 @@ const AboutPage = () => {
             </div>
 
             <div className="flex gap-4 pt-6 animate-fade-in-delay-3">
-              <button className="px-8 py-3 bg-[#2d4c7b] text-white rounded-lg font-semibold hover:bg-[#1a2940] transition-colors shadow-lg transform hover:scale-105 duration-300">
-                Learn More
-              </button>
-              <button className="px-8 py-3 bg-[#2d4c7b] text-white rounded-lg font-semibold hover:bg-[#1a2940] transition-colors shadow-lg transform hover:scale-105 duration-300">
+              <a href="/portfolio" className="px-8 py-3 bg-[#2d4c7b] text-white rounded-lg font-semibold hover:bg-[#1a2940] transition-colors shadow-lg transform hover:scale-105 duration-300">
+                Explore our businesses
+              </a>
+              <a href="#contact" className="px-8 py-3 bg-[#2d4c7b] text-white rounded-lg font-semibold hover:bg-[#1a2940] transition-colors shadow-lg transform hover:scale-105 duration-300">
                 Contact Us
-              </button>
+              </a>
             </div>
           </div>
         </div>

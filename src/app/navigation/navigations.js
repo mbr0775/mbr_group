@@ -3,14 +3,8 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import { ChevronDown, Menu, X, User, Search } from 'lucide-react';
-import { Inter } from 'next/font/google';
 import { businessGroups } from '../../lib/businesses';
 import mbrlogo from '../../../public/mbrlogo.png';
-
-const inter = Inter({ 
-  subsets: ['latin'],
-  display: 'swap',
-});
 
 const Navigation = () => {
   const [activeDropdown, setActiveDropdown] = useState(null);
@@ -58,6 +52,7 @@ const Navigation = () => {
   };
 
   const handleSmoothScroll = (e, targetId) => {
+    if (!targetId.startsWith('#')) return;
     e.preventDefault();
     const element = document.querySelector(targetId);
     if (element) {
@@ -73,13 +68,13 @@ const Navigation = () => {
   };
 
   return (
-    <nav className={`${inter.className} bg-white shadow-sm sticky top-0 z-50`}>
+    <nav className={`bg-white shadow-sm sticky top-0 z-50`}>
       {/* Desktop Navigation */}
-      <div className="hidden md:block border-b border-gray-200">
+      <div className="hidden lg:block border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20 cursor-pointer">
             {/* Left Side - Navigation Items */}
-            <div className="flex items-center space-x-8 transform -translate-x-[90px]">
+            <div className="flex items-center space-x-6">
               {navigationItems.map((item) => {
                 return (
                   <div
@@ -89,13 +84,21 @@ const Navigation = () => {
                     onMouseLeave={handleMouseLeave}
                   >
                     {item.hasDropdown ? (
-                      <button
-                        onClick={() => setActiveDropdown(activeDropdown === item.id ? null : item.id)}
-                        className="flex items-center gap-2 text-gray-700 hover:text-[#2d4c7b] font-medium transition-colors duration-200"
-                      >
-                        <span>{item.label}</span>
-                        <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${activeDropdown === item.id ? 'rotate-180' : ''}`} />
-                      </button>
+                      <div className="flex items-center gap-2">
+                        <a
+                          href="/portfolio"
+                          className="flex items-center gap-2 text-gray-700 hover:text-[#2d4c7b] font-medium transition-colors duration-200"
+                        >
+                          <span>{item.label}</span>
+                        </a>
+                        <button
+                          aria-label="Show business sections"
+                          aria-expanded={activeDropdown === item.id}
+                          onClick={() => setActiveDropdown(activeDropdown === item.id ? null : item.id)}
+                        >
+                          <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${activeDropdown === item.id ? 'rotate-180' : ''}`} />
+                        </button>
+                      </div>
                     ) : (
                       <a
                         href={item.href}
@@ -139,7 +142,7 @@ const Navigation = () => {
             </div>
 
             {/* Center Logo */}
-            <div className="absolute left-1/2 transform -translate-x-[-90px]">
+            <div className="shrink-0">
               <a 
                 href="#home" 
                 onClick={(e) => handleSmoothScroll(e, '#home')}
@@ -156,7 +159,7 @@ const Navigation = () => {
             </div>
 
             {/* Right Side - Search Icon, Contact Button, User Icon */}
-            <div className="flex items-center space-x-4 transform -translate-x-[-95px]">
+            <div className="flex items-center space-x-4 shrink-0">
               {/* Search Icon */}
               <button 
                 onClick={() => setDesktopSearchOpen(!desktopSearchOpen)}
@@ -198,7 +201,7 @@ const Navigation = () => {
       </div>
 
       {/* Mobile Navigation */}
-      <div className="md:hidden">
+      <div className="lg:hidden">
         {/* Mobile Header */}
         <div className="border-b border-gray-200">
           <div className="px-4 h-16 flex items-center justify-between">
@@ -253,13 +256,16 @@ const Navigation = () => {
                   <div key={item.id} className="px-2 py-0.5">
                     {item.hasDropdown ? (
                       <>
-                        <button
-                          onClick={() => setMobileDropdownOpen(!mobileDropdownOpen)}
-                          className="flex items-center justify-between w-full px-3 py-2.5 text-gray-800 hover:bg-gray-50 rounded-lg transition-colors text-sm"
-                        >
-                          <span className="font-medium">{item.label}</span>
+                        <div className="flex items-center justify-between px-3 py-2.5 text-gray-800 text-sm">
+                          <a href="/portfolio" className="font-medium">{item.label}</a>
+                          <button
+                            aria-label="Show business sections"
+                            aria-expanded={mobileDropdownOpen}
+                            onClick={() => setMobileDropdownOpen(!mobileDropdownOpen)}
+                          >
                           <ChevronDown className={`w-4 h-4 text-gray-600 transition-transform duration-200 ${mobileDropdownOpen ? 'rotate-180' : ''}`} />
-                        </button>
+                          </button>
+                        </div>
                         
                         {mobileDropdownOpen && (
                           <div className="mt-1 ml-2 space-y-0.5">

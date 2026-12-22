@@ -23,6 +23,12 @@ const structuredData = {
       name: siteName,
       url: siteUrl + "/",
       logo: logoUrl,
+      email: "info.mbrgoc@gmail.com",
+      telephone: "+94705373833",
+      address: [
+        { "@type": "PostalAddress", name: "Head Office", addressLocality: "Colombo", addressCountry: "LK" },
+        { "@type": "PostalAddress", name: "Sub Head Office", addressLocality: "Polonnaruwa", addressCountry: "LK" },
+      ],
       foundingDate: "2024",
       foundingLocation: { "@type": "Country", name: "Sri Lanka" },
       founder: { "@type": "Person", name: "Abdul Nasar Mubassir" },

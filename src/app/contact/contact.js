@@ -2,12 +2,6 @@
 
 import React, { useState } from 'react';
 import { Mail, Phone, MapPin, Send, User, MessageSquare, Building } from 'lucide-react';
-import { Inter } from 'next/font/google';
-
-const inter = Inter({ 
-  subsets: ['latin'],
-  display: 'swap',
-});
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -20,7 +14,6 @@ const Contact = () => {
   });
 
   const [errors, setErrors] = useState({});
-  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -56,32 +49,27 @@ const Contact = () => {
     return newErrors;
   };
 
-  const handleSubmit = () => {
+  const handleSubmit = (event) => {
+    event.preventDefault();
     const newErrors = validateForm();
-    
-    if (Object.keys(newErrors).length === 0) {
-      setIsSubmitting(true);
-      
-      setTimeout(() => {
-        console.log('Form submitted:', formData);
-        alert('Thank you for contacting us! We will get back to you soon.');
-        setFormData({
-          name: '',
-          email: '',
-          company: '',
-          phone: '',
-          subject: '',
-          message: ''
-        });
-        setIsSubmitting(false);
-      }, 1500);
-    } else {
-      setErrors(newErrors);
-    }
+    setErrors(newErrors);
+    if (Object.keys(newErrors).length > 0) return;
+
+    const subject = formData.subject.trim() || 'MBR Group enquiry';
+    const body = [
+      formData.message,
+      '',
+      'Name: ' + formData.name,
+      'Email: ' + formData.email,
+      'Company: ' + formData.company,
+      'Phone: ' + formData.phone,
+    ].join('\n');
+    window.location.href = 'mailto:info.mbrgoc@gmail.com?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   };
 
   return (
-    <section id="contact" className={`${inter.className} py-16 bg-gradient-to-br from-gray-50 to-gray-100`}>
+    <section id="contact" className="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
@@ -103,8 +91,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-1">Phone</h3>
-                  <p className="text-gray-600 text-sm">+1 (555) 123-4567</p>
-                  <p className="text-gray-600 text-sm">+1 (555) 987-6543</p>
+                  <a href="tel:+94705373833" className="text-gray-600 text-sm underline underline-offset-4">+94 70 537 3833</a>
                 </div>
               </div>
             </div>
@@ -116,8 +103,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-1">Email</h3>
-                  <p className="text-gray-600 text-sm">info@mbrgroup.com</p>
-                  <p className="text-gray-600 text-sm">support@mbrgroup.com</p>
+                  <a href="mailto:info.mbrgoc@gmail.com" className="text-gray-600 text-sm underline underline-offset-4 break-all">info.mbrgoc@gmail.com</a>
                 </div>
               </div>
             </div>
@@ -128,41 +114,25 @@ const Contact = () => {
                   <MapPin className="w-6 h-6 text-[#2d4c7b]" />
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">Address</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">Our Offices</h3>
                   <p className="text-gray-600 text-sm">
-                    123 Business Street<br />
-                    Suite 456<br />
-                    New York, NY 10001
+                    Head Office — Colombo, Sri Lanka<br />
+                    Sub Head Office — Polonnaruwa, Sri Lanka
                   </p>
                 </div>
               </div>
             </div>
 
-            <div className="bg-[#2d4c7b] rounded-2xl shadow-lg p-6 text-white">
-              <h3 className="font-semibold text-lg mb-3">Office Hours</h3>
-              <div className="space-y-2 text-sm">
-                <div className="flex justify-between">
-                  <span>Monday - Friday:</span>
-                  <span>9:00 AM - 6:00 PM</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Saturday:</span>
-                  <span>10:00 AM - 4:00 PM</span>
-                </div>
-                <div className="flex justify-between">
-                  <span>Sunday:</span>
-                  <span>Closed</span>
-                </div>
-              </div>
-            </div>
+
           </div>
 
           {/* Contact Form */}
           <div className="lg:col-span-2">
             <div className="bg-white rounded-2xl shadow-lg p-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">Send Us a Message</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">Email MBR Group</h3>
+              <p className="text-gray-600 mb-6">Complete your enquiry to open a draft in your email app. Review it and send it to info.mbrgoc@gmail.com.</p>
               
-              <div className="space-y-6">
+              <form onSubmit={handleSubmit} noValidate className="space-y-6">
                 {/* Name and Email Row */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
@@ -237,7 +207,7 @@ const Contact = () => {
                         value={formData.phone}
                         onChange={handleChange}
                         className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2d4c7b] focus:border-transparent transition-all duration-200 text-gray-900"
-                        placeholder="+1 (555) 123-4567"
+                        placeholder="+94 70 537 3833"
                       />
                     </div>
                   </div>
@@ -282,43 +252,19 @@ const Contact = () => {
                 {/* Submit Button */}
                 <div>
                   <button
-                    onClick={handleSubmit}
-                    disabled={isSubmitting}
-                    className={`w-full py-3 px-6 bg-[#2d4c7b] text-white rounded-lg font-semibold hover:bg-[#243d63] transition-all duration-200 shadow-md hover:shadow-lg flex items-center justify-center gap-2 ${isSubmitting ? 'opacity-70 cursor-not-allowed' : ''}`}
+                    type="submit"
+                    className="w-full py-3 px-6 bg-[#2d4c7b] text-white rounded-lg font-semibold hover:bg-[#243d63] transition-all duration-200 shadow-md hover:shadow-lg flex items-center justify-center gap-2"
                   >
-                    {isSubmitting ? (
-                      <>
-                        <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
-                        Sending...
-                      </>
-                    ) : (
-                      <>
-                        Send Message
-                        <Send className="w-5 h-5" />
-                      </>
-                    )}
+                    Open email draft
+                    <Send className="w-5 h-5" />
                   </button>
                 </div>
-              </div>
+              </form>
             </div>
           </div>
         </div>
 
-        {/* Map Section */}
-        <div className="mt-12">
-          <div className="bg-white rounded-2xl shadow-lg overflow-hidden h-96">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1841581283456!2d-73.98823492346746!3d40.758895971387246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus"
-              width="100%"
-              height="100%"
-              style={{ border: 0 }}
-              allowFullScreen=""
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="MBR Group Location"
-            ></iframe>
-          </div>
-        </div>
+
       </div>
     </section>
   );

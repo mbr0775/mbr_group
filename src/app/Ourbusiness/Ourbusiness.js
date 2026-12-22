@@ -64,9 +64,9 @@ const OurBusiness = () => {
                 enhance operational efficiency, and create sustainable value for businesses across 
                 various industries, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Explore Now
-              </button>
+              <a href="/portfolio#tokilo" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Tokilo Technologies services
+              </a>
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
@@ -109,9 +109,9 @@ const OurBusiness = () => {
                 Athimart connects customers with quality products through an innovative digital marketplace 
                 that prioritizes convenience, reliability, and customer satisfaction, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Learn More
-              </button>
+              <a href="/portfolio#athimart" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Athimart services
+              </a>
             </div>
           </div>
         </div>
@@ -145,9 +145,9 @@ const OurBusiness = () => {
                 including carpentry, plumbing, and masonry work, connecting skilled professionals with homeowners 
                 seamlessly, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Explore Now
-              </button>
+              <a href="/portfolio#fixthan" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Fixthan services
+              </a>
             </div>
           </div>
         </div>
@@ -172,9 +172,9 @@ const OurBusiness = () => {
                 and ensure environmental stewardship for future generations, fostering a healthier planet, 
                 always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Learn More
-              </button>
+              <a href="/portfolio#agrozin" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Agrozin services
+              </a>
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
@@ -249,9 +249,9 @@ const OurBusiness = () => {
                 ocean to table, maintaining strict quality controls and sustainable fishing practices to 
                 deliver fresh, healthy seafood products, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Explore Now
-              </button>
+              <a href="/portfolio#tidrox" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Tidrox services
+              </a>
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
@@ -294,9 +294,9 @@ const OurBusiness = () => {
                 high-quality food products and services, from ready-to-eat meals to specialty ingredients, 
                 all designed with health and convenience in mind, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Learn More
-              </button>
+              <a href="/portfolio#eatzwee" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Eatzwee services
+              </a>
             </div>
           </div>
         </div>
@@ -321,9 +321,9 @@ const OurBusiness = () => {
                 and after-sales support, ensuring customers receive reliable transportation solutions with 
                 exceptional service quality, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Explore Now
-              </button>
+              <a href="/portfolio#pistano" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Pistano services
+              </a>
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
@@ -366,9 +366,9 @@ const OurBusiness = () => {
                 cargo management, and end-to-end logistics services, ensuring timely and secure delivery 
                 of goods across multiple destinations, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Discover More
-              </button>
+              <a href="/portfolio#shipzem" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Shipzem services
+              </a>
             </div>
           </div>
         </div>
@@ -393,9 +393,9 @@ const OurBusiness = () => {
                 generation through solar, wind, and other renewable sources, helping businesses and 
                 communities transition to clean energy alternatives, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Learn More
-              </button>
+              <a href="/portfolio#neonzer" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Neonzer services
+              </a>
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
@@ -438,9 +438,9 @@ const OurBusiness = () => {
                 services with seamless ticket booking, live bus tracking, route suggestions, and multi-modal journey planning.
                 Download our mobile app today for hassle-free commuting and smart travel solutions.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Explore Now
-              </button>
+              <a href="/portfolio#genexza" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Genexza services
+              </a>
             </div>
           </div>
         </div>
@@ -474,9 +474,9 @@ const OurBusiness = () => {
                 services including tour packages, hotel bookings, and destination management, creating 
                 memorable journeys for travelers worldwide, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Explore Now
-              </button>
+              <a href="/portfolio#tripzem" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Tripzem services
+              </a>
             </div>
           </div>
         </div>
@@ -501,9 +501,9 @@ const OurBusiness = () => {
                 advice, wealth management, and investment opportunities, helping clients achieve their 
                 financial goals through informed decision-making and strategic planning, always delivering excellence.
               </p>
-              <button className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
-                Learn More
-              </button>
+              <a href="/portfolio#finexza" className="px-8 py-4 bg-[#264169] text-white rounded-full font-semibold hover:bg-[#1e3351] transition-colors duration-300 shadow-lg hover:shadow-xl">
+                View Finexza services
+              </a>
             </div>
             <div className="order-1 lg:order-2">
               <div className="rounded-3xl overflow-hidden shadow-2xl">
