@@ -12,8 +12,8 @@ const HomeSlideshow = () => {
     {
       id: 0,
       type: 'video',
-      title: "Welcome to MBR Group",
-      subtitle: "A business group founded in Sri Lanka",
+      title: "MBR Group in Sri Lanka",
+      subtitle: "Technology, agriculture and diversified businesses",
       description: "Explore our businesses in technology, agriculture, food, transport, energy, travel and finance.",
       videoUrl: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
       bgColor: "from-blue-600 to-purple-600"

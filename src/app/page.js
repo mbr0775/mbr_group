@@ -9,7 +9,7 @@ import Contact from "./contact/contact";
 
 export const metadata = pageMetadata(
   "/",
-  "MBR Group | Diversified Business Group Founded in Sri Lanka",
+  "MBR Group Sri Lanka | Official Website",
   "Founded in Sri Lanka by Abdul Nasar Mubassir in 2024, MBR Group brings together businesses in technology, agriculture, food, transport, energy, travel and finance."
 );
 
@@ -23,6 +23,7 @@ const structuredData = {
       name: siteName,
       url: siteUrl + "/",
       logo: logoUrl,
+      description: "MBR Group is a diversified business group founded in Sri Lanka in 2024 by Abdul Nasar Mubassir, with offices in Colombo and Polonnaruwa.",
       email: "info.mbrgoc@gmail.com",
       telephone: "+94705373833",
       address: [
